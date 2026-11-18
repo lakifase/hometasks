@@ -6,7 +6,7 @@ var elementForm = document.getElementById("UserEnter");
 
 // Считает ответ. Возвращает true, если данные корректны
 function solve() {
-    var D = parseFloat(elementD.value);
+    var D = parseFloat(elementD.value); /*10.5*/
     var A = parseFloat(elementA.value);
 
     if (!(D > 0) || !(A > 0)) {

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Смена адреса — Подкаст об эмиграции</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="hero">
+        <div class="container">
+            <span class="badge">Пилотный выпуск • Россия</span>
+            <h1>Смена адреса</h1>
+            <p class="subtitle">Истории, реальные цифры и звуки новых городов. Как переехать в другую страну и не потерять себя.</p>
+            
+            <div class="player-box">
+                <div class="player-info">
+                    <strong>Выпуск №1: Эмиграция в Россию</strong>
+                    <span>Записано во «Флигеле» • 3 гостя</span>
+                </div>
+                <div class="player-controls">
+                    <button type="button" id="playBtn" class="btn-primary">▶ Слушать выпуск</button>
+                    <button type="button" id="soundscapeBtn" class="btn-secondary">🎧 Звуковая картина (0:45)</button>
+                </div>
+            </div>
+
+            <!-- Блок с кнопками перехода (как ты просил: type="button" + JS-логика) -->
+            <div class="external-actions">
+                <button type="button" id="searchPodcastBtn" class="btn-outline">🔍 Найти подкаст в поисковике</button>
+                <button type="button" id="yandexSearchBtn" class="btn-outline">🔎 Искать в Яндексе</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="section">
+            <h2>Звуковая картина выпуска</h2>
+            <div class="card soundscape-card">
+                <p>Перед началом разговора мы погружаем слушателя в атмосферу новой страны через полевые записи и традиционные мотивы:</p>
+                <ul class="sound-list">
+                    <li><strong>Перезвоны:</strong> малиновый звон православных храмов, переборы балалайки и гармони.</li>
+                    <li><strong>Зима и просторы:</strong> хруст глубокого снега под ногами, ветер в хвойном лесу и шелест берез.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>Герои пилотного выпуска</h2>
+            <div class="grid-3">
+                <div class="card guest-card">
+                    <span class="tag">СНГ • 2 года в РФ</span>
+                    <h3>Гость 1 (Астана)</h3>
+                    <p><strong>Цель:</strong> Работа и карьера</p>
+                    <p>Первая эмиграция. Рассказывает о тонких культурных различиях при отсутствии языкового барьера.</p>
+                </div>
+                <div class="card guest-card">
+                    <span class="tag">Дальнее зарубежье • 1 год в РФ</span>
+                    <h3>Гость 2 (Буэнос-Айрес)</h3>
+                    <p><strong>Цель:</strong> Образование</p>
+                    <p>Первая эмиграция. Делится впечатлениями от первой снежной зимы, русской речи и бюрократии.</p>
+                </div>
+                <div class="card guest-card">
+                    <span class="tag">Опыт 3 стран • 4 года в РФ</span>
+                    <h3>Гость 3 (Берлин / Минск)</h3>
+                    <p><strong>Цель:</strong> Семья</p>
+                    <p>Третий переезд в жизни. Сравнивает российскую банковскую систему, медицину и ритм мегаполиса с Европой.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>Цифры выпуска</h2>
+            <div class="grid-3">
+                <div class="card stat-card">
+                    <div class="stat-number">5,7 млн</div>
+                    <p>Общее число мигрантов в России по данным МВД за 2025 год.</p>
+                </div>
+                <div class="card stat-card">
+                    <div class="stat-number">70,3%</div>
+                    <p>Доля опрошенных, свободно владеющих русским языком (рост с 57,6%).</p>
+                </div>
+                <div class="card stat-card">
+                    <div class="stat-number">32,0%</div>
+                    <p>Мигрантов часто чувствуют единство и близость с гражданами России.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>Подкаст «Смена адреса» • Записано во Флигеле</p>
+        </div>
+    </footer>
+
+    <!-- Подключаем отдельный файл JavaScript -->
+    <script src="syte.js"></script>
+</body>
+</html>
